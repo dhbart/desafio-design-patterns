@@ -1,6 +1,5 @@
 package com.estudojava.designpatterns.service;
 
-import com.estudojava.designpatterns.model.Filme;
 import com.estudojava.designpatterns.model.Genre;
 import com.estudojava.designpatterns.service.dto.TmdbFilmeResponse;
 import com.estudojava.designpatterns.service.dto.TmdbGenreResponse;

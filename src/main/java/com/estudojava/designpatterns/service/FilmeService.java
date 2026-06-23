@@ -1,7 +1,6 @@
 package com.estudojava.designpatterns.service;
 
 import com.estudojava.designpatterns.model.Filme;
-import com.estudojava.designpatterns.model.Genre;
 
 public interface FilmeService {
     Iterable<Filme> findAll();

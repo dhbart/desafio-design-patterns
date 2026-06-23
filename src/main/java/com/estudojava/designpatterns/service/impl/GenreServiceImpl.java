@@ -1,7 +1,5 @@
 package com.estudojava.designpatterns.service.impl;
 
-import com.estudojava.designpatterns.model.Filme;
-import com.estudojava.designpatterns.model.FilmeRepository;
 import com.estudojava.designpatterns.model.Genre;
 import com.estudojava.designpatterns.model.GenreRepository;
 import com.estudojava.designpatterns.service.GenreService;
@@ -11,7 +9,6 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
 import java.util.Optional;
 
 @Service
@@ -56,7 +53,7 @@ public class GenreServiceImpl implements GenreService {
     public void update(Long id, Genre genre) {
         Optional<Genre> genreBd = genreRepository.findById(id);
         if (genreBd.isPresent()) {
-            genreRepository.save(genre);;
+            genreRepository.save(genre);
         }
     }
 
